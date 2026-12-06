@@ -4,7 +4,8 @@
       "command": "npx",
       "args": ["-y", "firecrawl-mcp"],
       "env": {
-        "NODE_USE_ENV_PROXY": "1"
+        "NODE_USE_ENV_PROXY": "1",
+        "FIRECRAWL_API_KEY": "${FIRECRAWL_API_KEY:-fc-proxy-injected}"
       }
     }
   }
